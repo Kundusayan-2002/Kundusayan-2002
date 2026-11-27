@@ -170,32 +170,48 @@ me.say_hi()
 
 <!-- ================= GITHUB STATS ================= -->
 
+<!-- ================= GITHUB STATISTICS ================= -->
+
 <h2 align="center">📊 GitHub Statistics</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Kundusayan-2002&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" height="180" alt="GitHub Stats" />
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Kundusayan-2002&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github"
+    width="70%"
+    alt="GitHub Statistics"
+  />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kundusayan-2002&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages" />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kundusayan-2002&layout=compact&theme=tokyonight&hide_border=true"
+    width="50%"
+    alt="Most Used Languages"
+  />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Kundusayan-2002&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img
+    src="https://github-readme-streak-stats.herokuapp.com/?user=Kundusayan-2002&theme=tokyonight&hide_border=true"
+    width="80%"
+    alt="GitHub Contribution Streak"
+  />
 </p>
 
 ---
-
 <!-- ================= CONTRIBUTIONS ================= -->
 
 <h2 align="center">📈 Contribution Activity</h2>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kundusayan-2002&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Graph" />
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=Kundusayan-2002&theme=tokyo-night&hide_border=true&area=true"
+    width="100%"
+    alt="Contribution Activity Graph"
+  />
 </p>
 
 ---
-
 <!-- ================= TROPHIES ================= -->
 
 <h2 align="center">🏆 GitHub Achievements</h2>
