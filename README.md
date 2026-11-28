@@ -181,15 +181,6 @@ me.say_hi()
     alt="GitHub Statistics"
   />
 </p>
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kundusayan-2002&layout=compact&theme=tokyonight&hide_border=true"
-    width="50%"
-    alt="Most Used Languages"
-  />
-</p>
-
 <p align="center">
   <img
     src="https://github-readme-streak-stats.herokuapp.com/?user=Kundusayan-2002&theme=tokyonight&hide_border=true"
@@ -205,20 +196,21 @@ me.say_hi()
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Kundusayan-2002&theme=tokyo-night&hide_border=true&area=true"
-    width="100%"
-    alt="Contribution Activity Graph"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kundusayan-2002&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"
+    width="50%"
+    alt="Most Used Languages"
   />
 </p>
 
 ---
 <!-- ================= TROPHIES ================= -->
 
-<h2 align="center">🏆 GitHub Achievements</h2>
+<section align="center">
+  <h2 align="center">🏆 GitHub Achievements</h2>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Kundusayan-2002&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8" width="100%" alt="GitHub Trophies" />
-</p>
+
+  ![GitHub Trophies](profile/trophy.svg)
+</section>
 
 ---
 
@@ -230,18 +222,19 @@ me.say_hi()
   <a href="https://github.com/Kundusayan-2002">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
+
+  <a href="https://www.linkedin.com/in/sayan-kundu-165893246/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+
   <a href="mailto:kundusayan95@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
 <p align="center">
-  <a href="mailto:kundusayan95@gmail.com">
-    📧 <b>kundusayan95@gmail.com</b>
-  </a>
+  ✨ <b>Always Learning • Always Building • Always Improving</b> ✨
 </p>
-
----
 
 <!-- ================= FOOTER ================= -->
 
