@@ -19,7 +19,7 @@ jobs:
       - name: Generate real GitHub trophies
         uses: soulteary/github-profile-trophy-action@v1
         with:
-          options: 'username=Kundusayan-2002&theme=tokyonight&column=6&margin-w=10&margin-h=10'
+         options: 'username=Kundusayan-2002&theme=darkhub&column=6&margin-w=10&margin-h=10'
           path: profile/trophy.svg
           token: ${{ secrets.GH_TOKEN }}
 
