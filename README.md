@@ -51,7 +51,26 @@ me.say_hi()
 </p>
 
 ---
+<!-- ================= PORTFOLIO ================= -->
 
+<h2 align="center">🌐 My Portfolio</h2>
+
+<p align="center">
+  Explore my personal portfolio to discover my technical skills,
+  featured projects, and development journey.
+</p>
+
+<p align="center">
+  <a href="https://sayan-kundu-portfolio-a6dc.netlify.app/" target="_blank">
+    <img src="https://img.shields.io/badge/🚀_Visit_My_Portfolio-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Visit My Portfolio" />
+  </a>
+</p>
+
+<p align="center">
+  <b>Designed & Developed with HTML, CSS and JavaScript</b>
+</p>
+
+---
 <!-- ================= TECH STACK ================= -->
 
 <!-- ================= TECH STACK ================= -->
