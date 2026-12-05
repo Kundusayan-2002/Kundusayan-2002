@@ -209,7 +209,8 @@ me.say_hi()
 </p>
 
 ---
-<!-- ================= CONTRIBUTIONS ================= -->
+
+<!-- ================= TOP LANGUAGES ================= -->
 
 <h2 align="center">📈 Contribution Activity</h2>
 
@@ -222,6 +223,7 @@ me.say_hi()
 </p>
 
 ---
+
 <!-- ================= TROPHIES ================= -->
 
 <section align="center">
