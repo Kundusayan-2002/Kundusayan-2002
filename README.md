@@ -210,19 +210,19 @@ me.say_hi()
 
 ---
 
-<!-- ================= TOP LANGUAGES ================= -->
 
 <h2 align="center">📈 Contribution Activity</h2>
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kundusayan-2002&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"
+    src="./profile/top-langs.svg"
     width="50%"
     alt="Most Used Languages"
   />
 </p>
 
 ---
+
 
 <!-- ================= TROPHIES ================= -->
 
